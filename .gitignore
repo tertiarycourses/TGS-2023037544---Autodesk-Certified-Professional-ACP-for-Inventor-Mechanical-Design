@@ -1,0 +1,24 @@
+# Confidential — never push to GitHub. Assessment goes to Google Drive only.
+assessment/
+
+# Secrets / environment
+.env
+*.pem
+*.key
+
+# OS / editor junk
+.DS_Store
+**/.DS_Store
+*.lock
+~$*
+
+# Build / cache
+__pycache__/
+**/__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Reference extraction artifacts (large; keep source PPT only)
+reference/media/
+reference/_pptx_extract/

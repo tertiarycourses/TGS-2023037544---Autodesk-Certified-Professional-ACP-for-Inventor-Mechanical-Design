@@ -1,40 +1,19 @@
-# Inventor Mechanical Design Lab Guide
+# Labs — Technical Drawing with AutoCAD Mechanical
 
-This folder contains practical labs for TGS-2023037544 - Autodesk Certified Professional (ACP) for Inventor Mechanical Design.
+Hands-on lab files for **Technical Drawing with AutoCAD Mechanical** (TGS-2023037469).
 
-## Lab Sequence
+Each lab folder contains a `README.md` (step-by-step instructions), a PDF instruction sheet, and the AutoCAD Mechanical drawing file (`.dwg`) you open for the lab.
 
-| Lab | File | Outcome |
-| --- | --- | --- |
-| 1 | [Project Setup, Templates, Units, and Parameters](lab-01-project-setup-templates-parameters.md) | A configured Inventor project with templates, units, materials, and named parameters. |
-| 2 | [Sketches, Constraints, Dimensions, and Design Intent](lab-02-sketches-constraints-dimensions.md) | Fully constrained sketches that capture design intent. |
-| 3 | [Parametric Part Modeling and Feature Editing](lab-03-part-modeling-features.md) | A finished mechanical part using core Inventor features. |
-| 4 | [Assemblies, Constraints, Joints, and Interference Checks](lab-04-assemblies-constraints-joints.md) | A constrained assembly with motion checked and interference reviewed. |
-| 5 | [2D Drawings, Views, Dimensions, Parts Lists, and BOM](lab-05-drawings-views-dimensions-bom.md) | A production drawing with views, dimensions, balloons, and parts list. |
-| 6 | [Sheet Metal, Frame Tools, and Design Accelerator](lab-06-sheet-metal-frames-design-accelerator.md) | Sheet metal and mechanical design automation practice. |
-| 7 | [Presentations, Exploded Views, iParts, and Reuse](lab-07-presentations-exploded-views-iparts.md) | Exploded presentation views and reusable part variants. |
-| 8 | [Analysis, Export, Packaging, and Certification Review](lab-08-analysis-export-certification-review.md) | Analysis checks, exports, packaged files, and timed review practice. |
+| Lab | Topic | Title | Drawing file |
+|----|-------|-------|--------------|
+| 1 | 01 — Getting Started with AutoCAD Mechanical | [Setting Up a New Mechanical Drawing](lab-01-setup-mechanical-drawing/README.md) | `lab-01-setup-mechanical-drawing/Workspaces.dwg` |
+| 2 | 02 — Technical Drawing with AutoCAD Mechanical | [Creating Centerlines](lab-02-creating-centerlines/README.md) | `lab-02-creating-centerlines/BearingCase.dwg` |
+| 3 | 02 — Technical Drawing with AutoCAD Mechanical | [Construction Lines & Orthographic Projection](lab-03-construction-lines/README.md) | `lab-03-construction-lines/Orthographic-Projection.dwg` |
+| 4 | 03 — Part Lists | [Modify Tools & Section Views](lab-04-section-views/README.md) | `lab-04-section-views/Sawblade.dwg` |
+| 5 | 04 — Design Documentation | [Creating Dimensions](lab-05-creating-dimensions/README.md) | `lab-05-creating-dimensions/Machined-Part.dwg` |
+| 6 | 05 — Design Specification | [Layouts, Title Blocks & Viewports](lab-06-layouts-title-blocks-viewports/README.md) | `lab-06-layouts-title-blocks-viewports/Title Block.dwg` |
+| 7 | 05 — Design Specification | [Blocks, Attributes & Bill of Materials](lab-07-blocks-attributes-bom/README.md) | `lab-07-blocks-attributes-bom/Doorbell-Circuit.dwg` |
 
-## Expected Folder Structure
+## Software
 
-```text
-TGS-2023037544-Inventor-Labs/
-  00-Source-Data/
-  01-Project-Setup/
-  02-Sketches/
-  03-Parts/
-  04-Assemblies/
-  05-Drawings/
-  06-Advanced-Design/
-  07-Presentations/
-  08-Final-Deliverables/
-```
-
-## Submission Checklist
-
-- IPT part files
-- IAM assembly files
-- IDW or DWG drawing files
-- Final exported PDF drawing
-- Presentation or exploded view output
-- Pack and Go package if required
+AutoCAD Mechanical (Autodesk AutoCAD 2021 or later with the Mechanical toolset). A free 30-day trial and the Autodesk Education licence are available from autodesk.com.

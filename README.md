@@ -1,67 +1,68 @@
-# TGS-2023037544 - Autodesk Certified Professional (ACP) for Inventor Mechanical Design
+# Technical Drawing with AutoCAD Mechanical
 
-> Course: Autodesk Certified Professional (ACP) for Inventor Mechanical Design  
-> Course Code: TGS-2023037544  
-> Register here: https://www.tertiarycourses.com.sg/wsq-autodesk-certified-professional-acp-for-inventor-mechanical-design.html
+**WSQ Course Code:** TGS-2023037469
+**Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+**TSC:** Technical Drawing (DSN-TDR-3005-1.1)
+**Duration:** 2 days (16 hours) · Beginner
 
-Hands-on Autodesk Inventor mechanical design labs for learners preparing for the Autodesk Certified Professional credential. The labs cover project setup, constrained sketches, parametric part modeling, assemblies, drawings, sheet metal, design documentation, analysis, and certification-style review tasks.
+A hands-on WSQ course on producing, reviewing and releasing precise technical
+drawings using the **AutoCAD Mechanical** toolset — from setting up an ISO
+drawing to a fully dimensioned, ballooned assembly with a Bill of Materials.
 
-## Courseware
+## Learning Outcomes
 
-| Item | Description |
-| --- | --- |
-| [Learner Guide](LG-Autodesk-Certified-Professional-ACP-Inventor-Mechanical-Design.md) | Detailed step-by-step guide for completing the labs and preparing final deliverables. |
-| [Lab Guide](labs/README.md) | Lab catalogue grouped by Inventor mechanical design skill area. |
-| [Tools Reference](labs/tools.md) | Recommended Autodesk tools, source files, and learner setup checklist. |
+- **LO1** — Devise metrics and guidelines for technical drawing production and formulate solutions for problems encountered during development.
+- **LO2** — Analyse and review technical drawings, adhering to established specifications and construction needs.
+- **LO3** — Review technical drawings and specifications to ensure conformance to requirements and alignment with organisational strategies.
 
-## How to Use
+## Course Topics
 
-1. Install Autodesk Inventor or use the classroom computer provided by the instructor.
-2. Create a working folder named `TGS-2023037544-Inventor-Labs`.
-3. Complete the labs in sequence because later labs reuse parts, assemblies, and drawings from earlier exercises.
-4. Save each file with your name and lab number.
-5. Export final drawings to PDF for trainer review.
+| # | Topic | Coverage |
+|---|-------|----------|
+| 1 | Getting Started with AutoCAD Mechanical | User interface · drafting aids · units & limits · drafting standards |
+| 2 | Technical Drawing with AutoCAD Mechanical | Mechanical structure · components · centerlines · construction lines |
+| 3 | Part Lists | Machinery generators · modify & power tools · section views |
+| 4 | Design Documentation | Content libraries · properties · text · dimensions · layers |
+| 5 | Design Specification | Blocks & attributes · layouts · viewports · xrefs · BOM & parts lists |
 
-## Lab Catalogue
+## Repository Contents
 
-### Domain 1 - Project Setup and Parametric Part Design
+```
+courseware/
+  Technical Drawing with AutoCAD Mechanical-v8.pptx   Trainer slide deck (170 slides)
+  Technical Drawing with AutoCAD Mechanical-v8.pdf    Slide deck (PDF / learner slides)
+  LP-Technical Drawing with AutoCAD Mechanical.docx   Lesson Plan (+ .pdf)
+  LG-Technical Drawing with AutoCAD Mechanical.docx   Learner Guide (+ .pdf)
+LG-Technical Drawing with AutoCAD Mechanical.md       Learner Guide (Markdown mirror)
+labs/
+  lab-01 … lab-07/    Each lab: README.md + Lab-Instructions.pdf + the AutoCAD (.dwg) file
+```
 
-| Lab | Title | Focus |
-| --- | --- | --- |
-| [Lab 1](labs/lab-01-project-setup-templates-parameters.md) | Project Setup, Templates, Units, and Parameters | Project files, templates, units, material libraries, parameters |
-| [Lab 2](labs/lab-02-sketches-constraints-dimensions.md) | Sketches, Constraints, Dimensions, and Design Intent | 2D sketches, geometric constraints, dimensions, fully constrained profiles |
-| [Lab 3](labs/lab-03-part-modeling-features.md) | Parametric Part Modeling and Feature Editing | Extrude, revolve, hole, fillet, chamfer, shell, patterns, work features |
+## Hands-On Labs
 
-### Domain 2 - Assemblies and Mechanical Documentation
+| Lab | Topic | Title | Drawing file |
+|----|-------|-------|--------------|
+| 1 | 01 | Setting Up a New Mechanical Drawing | `Workspaces.dwg` |
+| 2 | 02 | Creating Centerlines | `BearingCase.dwg` |
+| 3 | 02 | Construction Lines & Orthographic Projection | `Orthographic-Projection.dwg` |
+| 4 | 03 | Modify Tools & Section Views | `Sawblade.dwg` |
+| 5 | 04 | Creating Dimensions | `Machined-Part.dwg` |
+| 6 | 05 | Layouts, Title Blocks & Viewports | `Title Block.dwg` |
+| 7 | 05 | Blocks, Attributes & Bill of Materials | `Doorbell-Circuit.dwg` |
 
-| Lab | Title | Focus |
-| --- | --- | --- |
-| [Lab 4](labs/lab-04-assemblies-constraints-joints.md) | Assemblies, Constraints, Joints, and Interference Checks | Components, constraints, joints, degrees of freedom, interference |
-| [Lab 5](labs/lab-05-drawings-views-dimensions-bom.md) | 2D Drawings, Views, Dimensions, Parts Lists, and BOM | Drawing views, annotations, dimensions, balloons, parts lists |
+## Software
 
-### Domain 3 - Advanced Mechanical Design Workflows
+AutoCAD Mechanical — Autodesk AutoCAD 2021 or later with the Mechanical toolset.
+A free 30-day trial and the Autodesk Education licence are available from
+[autodesk.com](https://www.autodesk.com).
 
-| Lab | Title | Focus |
-| --- | --- | --- |
-| [Lab 6](labs/lab-06-sheet-metal-frames-design-accelerator.md) | Sheet Metal, Frame Tools, and Design Accelerator | Sheet metal styles, flanges, flat patterns, frames, bolted connections |
-| [Lab 7](labs/lab-07-presentations-exploded-views-iparts.md) | Presentations, Exploded Views, iParts, and Reuse | Presentation files, tweaks, snapshots, iParts, content reuse |
+## Assessment
 
-### Domain 4 - Analysis, Output, and Certification Review
+- **Written Assessment (WA)** — Short-Answer Questions (SAQ), 6 questions, 1 hour, open book.
+- **Practical Performance (PP)** — hands-on AutoCAD Mechanical drawing tasks, 3 tasks, 90 minutes, open book.
 
-| Lab | Title | Focus |
-| --- | --- | --- |
-| [Lab 8](labs/lab-08-analysis-export-certification-review.md) | Analysis, Export, Packaging, and Certification Review | Mass properties, stress analysis basics, export formats, Pack and Go, timed review |
+Assessment papers are confidential and are **not** published in this repository.
 
-## Reference
+---
 
-- Autodesk Inventor mechanical design certification prep: https://www.autodesk.com/learn/ondemand/course/inventor-for-mechanical-design-professional-certification-prep-2025
-- Course registration: https://www.tertiarycourses.com.sg/wsq-autodesk-certified-professional-acp-for-inventor-mechanical-design.html
-- Autodesk Inventor documentation: https://help.autodesk.com/view/INVNTOR/
-- Autodesk Learning: https://www.autodesk.com/learn
-
-## Free Tools Used
-
-- Autodesk Inventor trial or licensed classroom installation
-- Autodesk Viewer
-- DWG TrueView
-- PDF viewer
+© 2026 Tertiary Infotech Academy Pte Ltd. All rights reserved · [tertiarycourses.com.sg](https://www.tertiarycourses.com.sg)
