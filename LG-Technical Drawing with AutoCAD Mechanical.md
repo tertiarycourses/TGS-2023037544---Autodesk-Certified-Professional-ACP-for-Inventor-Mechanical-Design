@@ -1,6 +1,6 @@
 # Technical Drawing with AutoCAD Mechanical — Learner Guide
 
-**WSQ Course Code:** TGS-2023037469  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v8 · 18 August 2026**
+**WSQ Course Code:** TGS-2023037469  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v9.0 · 21 August 2026**
 
 ## Contents
 
@@ -26,16 +26,16 @@
 
 ## Introduction
 
-This Learner Guide accompanies the WSQ course Technical Drawing with AutoCAD Mechanical (TGS-2023037469), conducted by Tertiary Infotech Academy Pte Ltd. It provides step-by-step instructions for all 7 hands-on labs, organised by the five course topics that make up the SkillsFuture Skills Framework TSC Technical Drawing (DSN-TDR-3005-1.1). Every lab uses a real drawing file (DWG) supplied in the labs/ folder of the course repository.
+This Learner Guide accompanies the WSQ course Technical Drawing with AutoCAD Mechanical (TGS-2023037469), conducted by Tertiary Infotech Academy Pte Ltd. It provides step-by-step instructions for all 7 hands-on labs, organised by the five course topics that make up the SkillsFuture Skills Framework TSC Technical Drawing (DSN-TDR-4005-1.1). Every lab uses a curated set of real drawing files (DWG) supplied in the labs/ folder of the course repository (36 validated DWGs in total).
 
 Use this guide alongside the course slide deck and the DWG files in each labs/ sub-folder. Each lab lists the AutoCAD Mechanical commands to run at every step, the drawing file to open, and a 'Test it' check so you can confirm your result before moving on. AutoCAD Mechanical commands are shown in UPPERCASE (e.g. AMPOWERDIM); type them at the command line or pick the matching ribbon tool.
 
 
 ## Course Learning Outcomes
 
-- LO1: Devise metrics and guidelines for technical drawing production and formulate solutions for problems encountered during development.
-- LO2: Analyse and review technical drawings, adhering to established specifications and construction needs.
-- LO3: Review technical drawings and specifications to ensure conformance to requirements and alignment with organisational strategies.
+- LO1: Formulate solutions for technical drawing problems using the AutoCAD Mechanical toolset to devise metrics and guidelines.
+- LO2: Review and analyse technical drawings to deliver design solutions.
+- LO3: Review technical drawings to ensure conformance to specifications and standards.
 
 
 ## Before You Start - Setting Up AutoCAD Mechanical
@@ -83,11 +83,18 @@ User interface · drafting aids · units & limits · drafting standards   (Mappi
 
 Learning outcome mapping: Devise metrics and guidelines for technical drawing production — template, workspace, units and limits (LO1 · A1).
 
-Goal: Create a new drawing from the ACADISO template, select the Drafting & Annotation workspace, set decimal millimetre units and A3 drawing limits, and import the ISO drafting standard — the setup guideline every drawing in this course follows.
+**Scenario**
 
-**Drawing file**
+Create a new drawing from the ACADISO template, select the Drafting & Annotation workspace, set decimal millimetre units and A3 drawing limits, and import the ISO drafting standard — the setup guideline every drawing in this course follows.
 
-Open labs/lab-01-setup-mechanical-drawing/Workspaces.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-01-setup-mechanical-drawing/Workspaces.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Workspaces.dwg - Guided starter for workspace and navigation checks
+- Configure-Annotation.dwg - ISO annotation and standards configuration audit
+- Conveyor-AutoCAD.dwg - Layer and object-property audit challenge
+- Gripper-Assembly.dwg - Mechanical-layer and structure inspection challenge
 
 **What you'll build**
 
@@ -132,11 +139,23 @@ A correctly configured ISO metric drawing, saved as MyFirstDrawing.dwg, plus the
    ```
 
 
+**Review questions**
+
+- Which settings are controlled by the drafting standard rather than by an individual object?
+- Which layer or property inconsistencies in Conveyor-AutoCAD.dwg would prevent a clean office standard?
+- What should be stored in a reusable mechanical template for future projects?
+
+**Evidence to retain**
+
+- MyFirstDrawing.dwg configured for ISO metric drafting
+- A screenshot or short note recording the current standard, units and limits
+- A three-item layer/property audit from one extension drawing
+
 **Test it**
 
 The status bar shows the Drafting & Annotation workspace, UNITS reports Decimal / 0.00, the grid fills an A3 area after ZOOM All, and AMOPTIONS shows ISO as the current standard.
 
-> **Note:** A full step list is also in labs/lab-01-setup-mechanical-drawing/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-01-setup-mechanical-drawing/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -157,22 +176,28 @@ Mechanical structure · components · centerlines · construction lines · geome
 
 Learning outcome mapping: Apply standard centerline symbology with the AMCENTLINE / AMCENCR* family (LO1 · K1 · A2).
 
-Goal: Open the BearingCase part drawing and add standard centerlines and centerline crosses to its holes and cylindrical features, so any engineer in any region reads the symmetry and hole centres the same way.
+**Scenario**
 
-**Drawing file**
+Open the motor profile drawing and add standard centerlines and centerline crosses to its holes and cylindrical features, so any engineer in any region reads the symmetry and hole centres the same way.
 
-Open labs/lab-02-creating-centerlines/BearingCase.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-02-creating-centerlines/Motor-Centerlines.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Motor-Centerlines.dwg - Primary centerline starter
+- Holes-and-Slots.dwg - Extension for center marks and repeated feature patterns
+- BearingCase.dwg - Legacy warm-up drawing
 
 **What you'll build**
 
-BearingCase.dwg fully annotated with centerlines, centerline crosses in holes and a bolt-circle pattern.   (Tools: AutoCAD Mechanical · AMCENTLINE · AMCENCROSS · AMCENCRINHOLE · AMCENCRFULLCIRCLE.)
+Motor-Centerlines.dwg fully annotated with centerlines and center crosses, plus a checked hole-and-slot extension.   (Tools: AutoCAD Mechanical · AMCENTLINE · AMCENCROSS · AMCENCRINHOLE · AMCENCRFULLCIRCLE.)
 
 **Step-by-step**
 
-1. Open BearingCase.dwg from the lab folder and zoom to the front view of the bearing case.
+1. Open Motor-Centerlines.dwg from the lab folder and zoom to the complete motor profile.
 
    ```bash
-   OPEN ▸ BearingCase.dwg  then  ZOOM ▸ Extents
+   OPEN ▸ Motor-Centerlines.dwg  then  ZOOM ▸ Extents
    ```
 
 2. Draw a centerline through the main bore: pick the start and end points on the contour edges and note the automatic extension.
@@ -206,11 +231,23 @@ BearingCase.dwg fully annotated with centerlines, centerline crosses in holes an
    ```
 
 
+**Review questions**
+
+- When should a full centerline be used instead of a center mark?
+- How does the AM_7 layer support consistent review and plotting?
+- Which hole-and-slot features need symmetry indicators and which do not?
+
+**Evidence to retain**
+
+- Completed Motor-Centerlines.dwg
+- One screenshot showing centerline objects on AM_7
+- A brief comparison of manual lines versus AutoCAD Mechanical centerline objects
+
 **Test it**
 
 Every hole and cylindrical feature carries a centerline or cross on layer AM_7, the bolt circle shows evenly distributed radial centerlines, and changing the extension setting updates them all.
 
-> **Note:** A full step list is also in labs/lab-02-creating-centerlines/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-02-creating-centerlines/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -219,11 +256,17 @@ Every hole and cylindrical feature carries a centerline or cross on layer AM_7, 
 
 Learning outcome mapping: Use construction-line tools to align orthographic views and analyse a drawing's construction needs (LO2 · A4).
 
-Goal: Open the orthographic projection exercise drawing and use the AMCONSTLINES family to project features between the front, top and side views, keeping all three views perfectly aligned.
+**Scenario**
 
-**Drawing file**
+Open the construction-line exercise drawing and use the AMCONSTLINES family to project features between the front, top and side views, keeping all three views perfectly aligned.
 
-Open labs/lab-03-construction-lines/Orthographic-Projection.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-03-construction-lines/Construction-Lines.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Construction-Lines.dwg - Primary construction-line starter
+- Designing-Lines.dwg - Extension for rays, xlines and design geometry
+- Orthographic-Projection.dwg - Legacy three-view warm-up drawing
 
 **What you'll build**
 
@@ -231,10 +274,10 @@ A three-view orthographic projection with features aligned via horizontal, verti
 
 **Step-by-step**
 
-1. Open Orthographic-Projection.dwg and study the given views — identify which features must align between views.
+1. Open Construction-Lines.dwg and study the given views — identify which features must align between views.
 
    ```bash
-   OPEN ▸ Orthographic-Projection.dwg
+   OPEN ▸ Construction-Lines.dwg
    ```
 
 2. Open the construction-line dialog and review the available variations.
@@ -268,11 +311,23 @@ A three-view orthographic projection with features aligned via horizontal, verti
    ```
 
 
+**Review questions**
+
+- Which dimensions must agree across the front, top and side views?
+- Why should construction geometry remain on a dedicated non-plotting layer?
+- When is an infinite XLINE preferable to a finite LINE?
+
+**Evidence to retain**
+
+- Completed Construction-Lines.dwg with aligned views
+- A screenshot before and after freezing the construction layer
+- A short note identifying one construction need discovered during review
+
 **Test it**
 
 All three orthographic views align exactly along the construction lines; freezing the construction layer leaves a clean, complete three-view projection.
 
-> **Note:** A full step list is also in labs/lab-03-construction-lines/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-03-construction-lines/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -293,22 +348,31 @@ Machinery generators · modify tools · power commands · section views   (Mappi
 
 Learning outcome mapping: Review and edit a part with the modify toolset, then produce a standard section view (LO2 · A3 A4).
 
-Goal: Open the Sawblade part drawing, tidy the geometry with trim/fillet/chamfer, then draw a section line with AMSECTIONLINE and hatch the cut faces to produce a standards-compliant section view.
+**Scenario**
 
-**Drawing file**
+Open the cylinder part drawing, tidy the geometry with trim/fillet/chamfer, then draw a section line with AMSECTIONLINE and hatch the cut faces to produce a standards-compliant section view.
 
-Open labs/lab-04-section-views/Sawblade.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-04-section-views/Cylinder-Part.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Cylinder-Part.dwg - Primary section-view starter
+- Cylinder-Part-Hatched.dwg - Comparison drawing for hatch and section review
+- Power-Commands.dwg - Extension for Power Copy, Edit and Erase
+- Weld-Flange.dwg - Extension for fillet, chamfer and fabrication annotation
+- Shaft-Spring-Assembly.dwg - Advanced mechanical part-generator challenge
+- Sawblade.dwg - Legacy modify-tools warm-up drawing
 
 **What you'll build**
 
-Sawblade.dwg with corrected geometry, a labelled A–A cutting plane and a hatched section view.   (Tools: AutoCAD Mechanical · TRIM · AMFILLET2D · CHAMFER · AMSECTIONLINE · HATCH.)
+Cylinder-Part.dwg with corrected geometry, a labelled A–A cutting plane and a hatched section view.   (Tools: AutoCAD Mechanical · TRIM · AMFILLET2D · CHAMFER · AMSECTIONLINE · HATCH.)
 
 **Step-by-step**
 
-1. Open Sawblade.dwg and inspect the part — find overlapping edges and sharp corners to treat.
+1. Open Cylinder-Part.dwg and inspect the part — identify the bore, shoulders and edges that the section must reveal.
 
    ```bash
-   OPEN ▸ Sawblade.dwg
+   OPEN ▸ Cylinder-Part.dwg
    ```
 
 2. Trim the overshooting edges using quick-mode trim with a crossing fence.
@@ -317,19 +381,19 @@ Sawblade.dwg with corrected geometry, a labelled A–A cutting plane and a hatch
    TRIM
    ```
 
-3. Round the internal corners of the blade cutouts with a 2 mm fillet.
+3. Round the specified shoulder transitions with a 2 mm fillet.
 
    ```bash
    AMFILLET2D ▸ radius 2
    ```
 
-4. Bevel the arbor-hole edge with a 1 × 45° chamfer.
+4. Bevel the bore edge with a 1 × 45° chamfer.
 
    ```bash
    CHAMFER ▸ distance 1 ▸ angle 45
    ```
 
-5. Draw a cutting-plane line A–A through the arbor hole, with arrows and labels.
+5. Draw a cutting-plane line A–A through the bore, with arrows and labels.
 
    ```bash
    AMSECTIONLINE
@@ -348,11 +412,23 @@ Sawblade.dwg with corrected geometry, a labelled A–A cutting plane and a hatch
    ```
 
 
+**Review questions**
+
+- Which internal features become clearer in section than in an exterior view?
+- Why must adjacent components use distinguishable hatch orientation or spacing?
+- Which edits are safer with Power Commands because the geometry carries mechanical intelligence?
+
+**Evidence to retain**
+
+- Completed Cylinder-Part.dwg with A-A section
+- A screenshot showing section line, label and hatch
+- A review note comparing the result with Cylinder-Part-Hatched.dwg
+
 **Test it**
 
-The sawblade geometry is clean (no overshoots), fillets and chamfers are applied, and a hatched section view with a labelled A–A cutting plane matches the ISO section view style.
+The cylinder geometry is clean (no overshoots), fillets and chamfers are applied, and a hatched section view with a labelled A–A cutting plane matches the ISO section view style.
 
-> **Note:** A full step list is also in labs/lab-04-section-views/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-04-section-views/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -373,22 +449,32 @@ Content libraries · properties · text · dimensions · layers   (Mapping: LO2 
 
 Learning outcome mapping: Fully dimension a machined part to specification with Power Dimensions (LO2 · K5 · A3).
 
-Goal: Open the machined part exercise drawing and dimension it completely: linear, radial, angular and ordinate dimensions via AMPOWERDIM, then a chained set with AMAUTODIM — every size a machinist needs, nothing duplicated.
+**Scenario**
 
-**Drawing file**
+Open the Power Dimensions exercise drawing and dimension it completely: linear, radial, angular and ordinate dimensions via AMPOWERDIM, then a chained set with AMAUTODIM — every size a machinist needs, nothing duplicated.
 
-Open labs/lab-05-creating-dimensions/Machined-Part.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-05-creating-dimensions/Power-Dimensions.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Power-Dimensions.dwg - Primary ISO dimensioning starter
+- Editing-Dimensions.dwg - Dimension editing and tolerance extension
+- Multiple-Dimensions.dwg - Chain, baseline and multiple-dimension extension
+- Hole-Charts-and-Fits.dwg - Hole chart, fit and tolerance extension
+- Annotation-Symbols.dwg - Manufacturing annotation review
+- Shaft-Calculations.dwg - Advanced calculation-driven documentation challenge
+- Machined-Part.dwg - Legacy dimensioning warm-up drawing
 
 **What you'll build**
 
-Machined-Part.dwg fully dimensioned to ISO — linear, radial, angular and an ordinate hole set.   (Tools: AutoCAD Mechanical · AMPOWERDIM · AMAUTODIM · DIMSTYLE (via AMOPTIONS).)
+Power-Dimensions.dwg fully dimensioned to ISO, supported by editing, multiple-dimension and hole-chart checks.   (Tools: AutoCAD Mechanical · AMPOWERDIM · AMAUTODIM · DIMSTYLE (via AMOPTIONS).)
 
 **Step-by-step**
 
-1. Open Machined-Part.dwg and plan the dimension scheme — datum edges, feature sizes, hole positions.
+1. Open Power-Dimensions.dwg and plan the dimension scheme — datum edges, feature sizes and hole positions.
 
    ```bash
-   OPEN ▸ Machined-Part.dwg
+   OPEN ▸ Power-Dimensions.dwg
    ```
 
 2. Place linear dimensions from the datum edges with Power Dimension — note it recognises each object type.
@@ -422,11 +508,23 @@ Machined-Part.dwg fully dimensioned to ISO — linear, radial, angular and an or
    ```
 
 
+**Review questions**
+
+- Which edges should act as datums to avoid tolerance accumulation?
+- Where would chained dimensions create ambiguity or stacked tolerance risk?
+- Which annotations belong in a hole chart instead of repeated callouts?
+
+**Evidence to retain**
+
+- Completed Power-Dimensions.dwg
+- A screenshot of one linear, one radial/diameter and one angular dimension
+- A dimension audit listing any duplicate, missing or overridden dimensions
+
 **Test it**
 
 Every feature is dimensioned exactly once, chained dimensions share one baseline system, and all dimensions follow the ISO dimension style with no overrides.
 
-> **Note:** A full step list is also in labs/lab-05-creating-dimensions/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-05-creating-dimensions/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -447,11 +545,19 @@ Blocks & attributes · sheets & layouts · viewports · xrefs · BOM & parts lis
 
 Learning outcome mapping: Document a design on a paper-space layout with a title block and scaled viewports (LO3 · A5 A6).
 
-Goal: Open the Title Block drawing, set up an ISO A3 layout, insert the title block, and create scaled layout viewports presenting the model — the deliverable sheet a design office releases.
+**Scenario**
 
-**Drawing file**
+Open the Views and Layouts drawing, set up an ISO A3 layout, insert the title block, and create scaled layout viewports presenting the model — the deliverable sheet a design office releases.
 
-Open labs/lab-06-layouts-title-blocks-viewports/Title Block.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-06-layouts-title-blocks-viewports/Views-and-Layouts.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- Views-and-Layouts.dwg - Primary paper-space and viewport starter
+- Sheet-Model.dwg - Sheet-model documentation extension
+- Titleblocks-and-Borders.dwg - Title block and border configuration extension
+- Annotation-Views.dwg - Advanced annotation-view challenge
+- Title Block.dwg - Legacy title-block warm-up drawing
 
 **What you'll build**
 
@@ -459,10 +565,10 @@ An ISO A3 layout with a completed title block and two locked, scaled viewports, 
 
 **Step-by-step**
 
-1. Open 'Title Block.dwg' and switch to a layout tab to enter paper space.
+1. Open Views-and-Layouts.dwg and switch to a layout tab to enter paper space.
 
    ```bash
-   OPEN ▸ Title Block.dwg  then  click Layout1
+   OPEN ▸ Views-and-Layouts.dwg  then  click Layout1
    ```
 
 2. Set the page to ISO A3 (420 × 297) landscape in the Page Setup Manager.
@@ -496,11 +602,23 @@ An ISO A3 layout with a completed title block and two locked, scaled viewports, 
    ```
 
 
+**Review questions**
+
+- Why is model geometry drawn at 1:1 while viewport scale is set in paper space?
+- Which title-block fields must be complete before controlled release?
+- What failure can occur when a viewport remains unlocked?
+
+**Evidence to retain**
+
+- Completed Views-and-Layouts.dwg
+- A plotted A3 PDF showing the 1:2 main view and 1:1 detail
+- A screenshot confirming both viewport displays are locked
+
 **Test it**
 
 The layout plots to an A3 PDF where the main view measures exactly 1:2 and the detail 1:1, and panning inside the locked viewports is impossible.
 
-> **Note:** A full step list is also in labs/lab-06-layouts-title-blocks-viewports/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-06-layouts-title-blocks-viewports/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -509,40 +627,51 @@ The layout plots to an A3 PDF where the main view measures exactly 1:2 and the d
 
 Learning outcome mapping: Turn repeated symbols into attributed blocks, add part references and generate a BOM (LO3 · K5 K6 · A6).
 
-Goal: Open the doorbell circuit project, convert its repeated symbols into blocks with attributes, attach part references, and generate a Bill of Materials with balloons and a parts list — the complete specification package.
+**Scenario**
 
-**Drawing file**
+Open the structured assembly drawing, review its mechanical components, attach or edit part references, and generate a Bill of Materials with balloons and a parts list — the complete specification package.
 
-Open labs/lab-07-blocks-attributes-bom/Doorbell-Circuit.dwg in AutoCAD Mechanical before you begin.
+**Drawing files**
+
+Open labs/lab-07-blocks-attributes-bom/BOM-Structure.dwg in AutoCAD Mechanical before you begin. Work on a saved copy so the supplied starter remains reusable.
+
+- BOM-Structure.dwg - Primary structured BOM starter
+- Part-References.dwg - Part-reference creation warm-up
+- BOM-Parts.dwg - Parts-list and balloon extension
+- Configure-BOM.dwg - BOM column and standards configuration extension
+- Revision-Lists.dwg - Revision-control documentation challenge
+- Drive-Assembly-Mechanical.dwg - Mechanical-structure comparison
+- Drive-Assembly-AutoCAD.dwg - Plain AutoCAD comparison for reusable drawing data
+- Doorbell-Circuit.dwg - Legacy attributed-block warm-up drawing
 
 **What you'll build**
 
-Doorbell-Circuit.dwg with attributed blocks, ballooned components and a generated parts list table.   (Tools: AutoCAD Mechanical · BLOCK · ATTDEF · Part Reference · AMBOM · AMPARTLIST · AMBALLOON.)
+BOM-Structure.dwg with verified part data, numbered balloons and a generated parts list table.   (Tools: AutoCAD Mechanical · BLOCK · ATTDEF · Part Reference · AMBOM · AMPARTLIST · AMBALLOON.)
 
 **Step-by-step**
 
-1. Open Doorbell-Circuit.dwg and identify the repeated components (switch, bell, battery, wiring symbols).
+1. Open BOM-Structure.dwg and inspect the component hierarchy in the Mechanical Browser.
 
    ```bash
-   OPEN ▸ Doorbell-Circuit.dwg
+   OPEN ▸ BOM-Structure.dwg
    ```
 
-2. Define an attribute for the part number and description of one symbol.
+2. Review the existing part references and identify any missing part number, description or material values.
 
    ```bash
-   ATTDEF ▸ tag PARTNO
+   Annotate ▸ BOM ▸ Part Reference ▸ Edit
    ```
 
-3. Create a block from the symbol including its attribute definition, then insert two instances and fill the values.
-
-   ```bash
-   BLOCK  then  INSERT
-   ```
-
-4. Attach part references to the main components, entering description and material into the BOM data.
+3. Create or correct part references for at least three components.
 
    ```bash
    Annotate ▸ BOM ▸ Part Reference ▸ Create
+   ```
+
+4. Compare the structured assembly with BOM-Parts.dwg and note how component structure affects BOM rows.
+
+   ```bash
+   OPEN ▸ BOM-Parts.dwg
    ```
 
 5. Create the main Bill of Materials for the drawing and review the collected rows.
@@ -558,11 +687,23 @@ Doorbell-Circuit.dwg with attributed blocks, ballooned components and a generate
    ```
 
 
+**Review questions**
+
+- How does mechanical component structure change the BOM compared with plain blocks?
+- Which part-reference fields are essential for purchasing and manufacturing?
+- What information should be controlled through BOM configuration rather than typed into each row?
+
+**Evidence to retain**
+
+- Completed BOM-Structure.dwg
+- A screenshot of the Mechanical Browser and the generated BOM
+- A comparison note for Drive-Assembly-Mechanical.dwg versus Drive-Assembly-AutoCAD.dwg
+
 **Test it**
 
 Every component carries a numbered balloon, the parts list rows match the part references one-for-one, and editing a part reference updates the BOM and parts list automatically.
 
-> **Note:** A full step list is also in labs/lab-07-blocks-attributes-bom/README.md (and the PDF instruction sheet). Save your finished drawing in the same lab folder.
+> **Note:** The same activity is provided in labs/lab-07-blocks-attributes-bom/README.md and README.pdf. Save your finished drawing in the same lab folder.
 
 ---
 
@@ -611,7 +752,6 @@ These commands recur across the labs and the assessment. Keep this list handy wh
 - Redo the labs from memory until the command workflow (setup, draw, dimension, layout, plot) is automatic.
 - Written Assessment (WA): revise the command reference above and the 'Key concepts' for each topic - the SAQ tests centerline commands, fillet vs chamfer, balloons, shaft tools, part-list tools and XREF.
 - Practical Performance (PP): practise the full workflow end-to-end - set up an ISO drawing, draw a plate with holes, dimension it, create a coordinate table, set up an A3 layout at scale and plot to PDF.
-- Sharpen your exam readiness with the Tertiary Infotech practice exams: https://exams.tertiaryinfotech.com
 - The assessment is open book - bring these slides and this Learner Guide.
 
 

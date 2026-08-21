@@ -19,6 +19,14 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Reference extraction artifacts (large; keep source PPT only)
-reference/media/
-reference/_pptx_extract/
+# Source/reference materials are private build inputs.
+reference/
+
+# Private build tooling and QA intermediates
+.claude/
+.codex/
+courseware/archive/
+courseware/assets/
+qa/
+qa-*/
+render*/
